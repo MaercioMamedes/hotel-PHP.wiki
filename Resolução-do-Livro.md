@@ -14,7 +14,16 @@ Tabela 1.1 - Áreas de conhecimento para gestão de um projeto de software – A
           <td>Gerenciamento de integração</td>
 	  <td>Coordena a integração das diversas áreas que estão envolvidas no projeto</td>
      </tr>
-Gerenciamento de escopo	Responsável por gerenciar tarefas relacionadas com o que deve ou não fazer parte do projeto
+     <tr>
+         <td>Gerenciamento de escopo</td>
+         <td>Responsável por gerenciar tarefas relacionadas com o que deve ou não fazer parte do projeto</td>
+     </tr>
+     <tr>
+         <td></td>
+     </tr>
+
+
+	
 Gerenciamento do tempo	Responsável pela administração do tempo na realização das atividades do projeto
 Gerenciamento de custo	Controla o uso dos recursos financeiros (orçamento) aprovados para execução
 do projeto
