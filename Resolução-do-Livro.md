@@ -5,7 +5,12 @@ Consiste basicamente em um evento com de duração prefinido e temporário. Em o
 Comentário: Na elaboração do projeto são elaborados os layouts de telas e relatórios e são criados a estrutura de banco de dados e os diagramas gráficos para o desenvolvimento do software.
 2)	Cite quatro áreas de conhecimento que devem fazer parte de um projeto.
 Tabela 1.1 - Áreas de conhecimento para gestão de um projeto de software – ALVES (2017) P.21  
-Área	Descrição
+<table>
+     <tr>
+         <td> Área </td>
+	 <td> Descrição</td>
+     </tr>
+</table>
 Gerenciamento de integração	Coordena a integração das diversas áreas que estão envolvidas no projeto
 Gerenciamento de escopo	Responsável por gerenciar tarefas relacionadas com o que deve ou não fazer parte do projeto
 Gerenciamento do tempo	Responsável pela administração do tempo na realização das atividades do projeto
