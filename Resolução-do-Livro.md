@@ -1,4 +1,5 @@
-# RESOLUÇÃO DOS EXERCÍCIOS DO LIVRO Construindo uma Aplicação Web Completa com PHP e MySQL <br>## Wiliam Pereira Alves. Novatec<br>
+# RESOLUÇÃO DOS EXERCÍCIOS DO LIVRO Construindo uma Aplicação Web Completa com PHP e MySQL<br>
+## Wiliam Pereira Alves. Novatec<br>
 MÓDULO 1 – CAPÍTULO 1
 ### 1)	Descreva resumidamente a definição de projeto.
 Consiste basicamente em um evento com de duração prefinido e temporário. Em outras palavras, ele tem um início e um fim.
