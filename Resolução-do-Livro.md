@@ -19,24 +19,38 @@ Tabela 1.1 - Áreas de conhecimento para gestão de um projeto de software – A
          <td>Responsável por gerenciar tarefas relacionadas com o que deve ou não fazer parte do projeto</td>
      </tr>
      <tr>
-         <td></td>
+         <td>Gerenciamento do tempo</td>
+         <td>Responsável pela administração do tempo na realização das atividades do projeto</td>
      </tr>
-
-
-	
-Gerenciamento do tempo	Responsável pela administração do tempo na realização das atividades do projeto
-Gerenciamento de custo	Controla o uso dos recursos financeiros (orçamento) aprovados para execução
-do projeto
-Gerenciamento de qualidade	Procura garantir que todas as funcionalidades previstas funcionem perfeitamente 
-e apresentem um bom desempenho
-Gerenciamento de recursos humanos	Tem como função coordenar a alocação de pessoas para as atividades a serem
- executadas
-Gerenciamento de comunicações	Responsável por organizar e distribuir informações entre os membros da esquipe 
-de projeto
-Gerenciamento de riscos	Procura identificar possíveis riscos que possam ocorrer durante a execução do projeto
-Gerenciamento de suprimento	Responsável pela obtenção de recursos materiais ou de mão de obra para o andamento
-do projeto
-    </table>
+     <tr>
+         <td>Gerenciamento de custo</td>
+         <td>Controla o uso dos recursos financeiros (orçamento) aprovados para execução
+do projeto</td>
+     </tr>
+     <tr>
+         <td>Gerenciamento de qualidade</td>
+         <td>Procura garantir que todas as funcionalidades previstas funcionem perfeitamente 
+e apresentem um bom desempenho</td>
+     </tr>
+     <tr>
+         <td>Gerenciamento de recursos humanos</td>
+         <td>Tem como função coordenar a alocação de pessoas para as atividades a serem
+ executadas</td>
+     </tr>
+     <tr>
+         <td>Gerenciamento de comunicações</td>
+         <td>Responsável por organizar e distribuir informações entre os membros da esquipe 
+de projeto</td>
+     <tr>
+         <td>Gerenciamento de riscos</td>
+         <td>Procura identificar possíveis riscos que possam ocorrer durante a execução do projeto</td>
+     </tr>
+     <tr>
+         <td>Gerenciamento de suprimento</td>
+         <td>Responsável pela obtenção de recursos materiais ou de mão de obra para o andamento
+do projeto</td>
+     </tr>
+</table>
 
 3)	Quais são as fases que compõem o desenvolvimento de sistemas?
 
