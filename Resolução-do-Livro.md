@@ -1,9 +1,9 @@
-RESOLUÇÃO DOS EXERCÍCIOS DO LIVRO Construindo uma Aplicação Web Completa com PHP e MySQL -Wiliam Pereira Alves. Novatec
+# RESOLUÇÃO DOS EXERCÍCIOS DO LIVRO Construindo uma Aplicação Web Completa com PHP e MySQL <br>## Wiliam Pereira Alves. Novatec<br>
 MÓDULO 1 – CAPÍTULO 1
-1)	Descreva resumidamente a definição de projeto.
+### 1)	Descreva resumidamente a definição de projeto.
 Consiste basicamente em um evento com de duração prefinido e temporário. Em outras palavras, ele tem um início e um fim.
 Comentário: Na elaboração do projeto são elaborados os layouts de telas e relatórios e são criados a estrutura de banco de dados e os diagramas gráficos para o desenvolvimento do software.
-2)	Cite quatro áreas de conhecimento que devem fazer parte de um projeto.
+### 2)	Cite quatro áreas de conhecimento que devem fazer parte de um projeto.
 Tabela 1.1 - Áreas de conhecimento para gestão de um projeto de software – ALVES (2017) P.21  
 <table>
      <tr>
@@ -52,7 +52,7 @@ do projeto</td>
      </tr>
 </table>
 
-3)	Quais são as fases que compõem o desenvolvimento de sistemas?
+### 3)	Quais são as fases que compõem o desenvolvimento de sistemas?
 
 Entendimento: Etapa onde são definidos os requisitos do sistema, realizando uma exploração inicial das necessidades que devem ser contempladas pelo sistema, além de definir a solução para o problema.
 Construção: nesta etapa é definida como a solução será desenvolvida, definindo a linguagem de programação e a estrutura de dados.
@@ -69,14 +69,14 @@ Método: fornecem as informações técnicas para o desenvolvimento do software 
 
 Ferramenta: possibilitam um alicerce automatizado ou semiautomatizado para o processo e para os métodos; quando as ferramentas são integradas de modo que a informação criada possa ser usada por outra ferramenta, é estabelecido um suporte ao desenvolvimento de software, conhecido como engenharia de software auxiliado por computador.
 
-4)	Quais as atividades relacionadas com o processo de desenvolvimento de software?
+### 4)	Quais as atividades relacionadas com o processo de desenvolvimento de software?
 Aquisição de conhecimento sobre o produto/processo:
 
-5)	Qual é a norma técnica publicada especificamente para servir de orientação e padronização no desenvolvimento de softwares?
-6)	Cite as fases em que o ciclo de vida de um projeto pode ser dividido.
-7)	Descreva o seu conceito sobre abstração.
-8)	Descreva o seu conceito sobre refinamento.
-9)	Descreva seu conceito sobre modularidade.
-10)	O que são diagrama de fluxo de dados e qual a sua utilidade no projeto de sistemas?
-11)	Qual o objetivo em se utilizar uma medição no projeto?
-12)	Quais são as tarefas que devem ser realizadas para análise de risco de um projeto?
+### 5)	Qual é a norma técnica publicada especificamente para servir de orientação e padronização no desenvolvimento de softwares?
+### 6)	Cite as fases em que o ciclo de vida de um projeto pode ser dividido.
+### 7)	Descreva o seu conceito sobre abstração.
+### 8)	Descreva o seu conceito sobre refinamento.
+### 9)	Descreva seu conceito sobre modularidade.
+### 10)	O que são diagrama de fluxo de dados e qual a sua utilidade no projeto de sistemas?
+### 11)	Qual o objetivo em se utilizar uma medição no projeto?
+### 12)	Quais são as tarefas que devem ser realizadas para análise de risco de um projeto?
