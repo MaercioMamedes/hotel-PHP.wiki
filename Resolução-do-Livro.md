@@ -10,8 +10,10 @@ Tabela 1.1 - Áreas de conhecimento para gestão de um projeto de software – A
          <td> Área </td>
 	 <td> Descrição</td>
      </tr>
-</table>
-Gerenciamento de integração	Coordena a integração das diversas áreas que estão envolvidas no projeto
+     <tr>
+          <td>Gerenciamento de integração</td>
+	  <td>Coordena a integração das diversas áreas que estão envolvidas no projeto</td>
+     </tr>
 Gerenciamento de escopo	Responsável por gerenciar tarefas relacionadas com o que deve ou não fazer parte do projeto
 Gerenciamento do tempo	Responsável pela administração do tempo na realização das atividades do projeto
 Gerenciamento de custo	Controla o uso dos recursos financeiros (orçamento) aprovados para execução
@@ -25,6 +27,7 @@ de projeto
 Gerenciamento de riscos	Procura identificar possíveis riscos que possam ocorrer durante a execução do projeto
 Gerenciamento de suprimento	Responsável pela obtenção de recursos materiais ou de mão de obra para o andamento
 do projeto
+    </table>
 
 3)	Quais são as fases que compõem o desenvolvimento de sistemas?
 
